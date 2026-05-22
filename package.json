@@ -1,0 +1,15 @@
+{
+  "name": "claude-budget",
+  "version": "0.1.0",
+  "description": "Token + cost tracker for Claude Code with hard limits and alerts.",
+  "type": "module",
+  "bin": {
+    "claude-budget": "dist/cli.js"
+  },
+  "keywords": ["claude-code", "cost-tracking", "budget", "anthropic", "developer-tools"],
+  "author": "Kasim Mohammed",
+  "license": "MIT",
+  "repository": "git+https://github.com/kasimmj/claude-code-budget-guard.git",
+  "engines": {"node": ">=18"},
+  "files": ["dist", "README.md", "LICENSE"]
+}
